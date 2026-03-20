@@ -8,3 +8,4 @@ python-dotenv
 mysqlclient
 django-cors-headers
 pillow
+firebase-admin
