@@ -1,0 +1,10 @@
+django 
+djangorestframework
+google-genai
+chromadb
+sentence-transformers
+pypdf 
+python-dotenv
+mysqlclient
+django-cors-headers
+pillow
