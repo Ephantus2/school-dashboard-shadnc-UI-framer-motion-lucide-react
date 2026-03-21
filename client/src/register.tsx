@@ -9,7 +9,7 @@ type logData = {
   password: string
 }
 
-const register = () => {
+const Register = () => {
   const [loginData, setLoginData] = useState<logData>({
     email: "",
     password: ""
@@ -48,4 +48,4 @@ const register = () => {
   )
 }
 
-export default register
+export default Register
