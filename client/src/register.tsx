@@ -33,7 +33,7 @@ const Register = () => {
   }
   
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>): void => {
-    e.preventDefault
+    e.preventDefault()
     login(loginData.email, loginData.password)
   }
 
