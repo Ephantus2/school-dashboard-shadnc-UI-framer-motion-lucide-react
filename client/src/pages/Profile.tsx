@@ -1,0 +1,62 @@
+import { useState } from "react";
+import axios from "axios"
+import {auth} from "../firebase";
+
+
+const Profile = () => {
+      const [course, setCourse] = useState("");
+  const [university, setUniversity] = useState("");
+  const [level, setLevel] = useState("");
+
+  const updateProfile = async () => {
+    try{
+        const token = await auth.currentUser?.getIdToken();
+
+        await axios.post(
+            "http://localhost:8000/api/update-profile/",
+            {
+                course,
+                university,
+                level
+            },
+            {
+                headers: {
+                    Authorization: `Bearer ${token}`
+                }
+            }
+        );
+        alert("profile updated")
+    } catch (error: any){
+        console.log(error.message);
+    }
+  }
+
+  return (
+    <div>
+
+      <h2>Update Profile</h2>
+
+      <input
+        placeholder="Course"
+        onChange={(e) => setCourse(e.target.value)}
+      />
+
+      <input
+        placeholder="University"
+        onChange={(e) => setUniversity(e.target.value)}
+      />
+
+      <input
+        placeholder="Level"
+        onChange={(e) => setLevel(e.target.value)}
+      />
+
+      <button onClick={updateProfile}>
+        Save Profile
+      </button>
+
+    </div>
+  )
+}
+
+export default Profile

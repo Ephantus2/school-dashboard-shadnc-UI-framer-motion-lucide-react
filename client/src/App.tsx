@@ -1,9 +1,12 @@
-import Register from "./register"
+import { Outlet, Link } from "react-router-dom"
 
 const App = () => {
   return (
     <>
-    <Register />
+    <nav>
+      <Link to="/register">Register</Link> | <Link to="/profile">Profile</Link>
+    </nav>
+    <Outlet />
     </>
   )
 }

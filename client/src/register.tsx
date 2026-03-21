@@ -2,6 +2,7 @@ import {auth} from "./firebase"
 import { signInWithEmailAndPassword } from "firebase/auth"
 import axios from "axios"
 import { useState } from "react"
+import { replace, useNavigate } from "react-router-dom"
 
 
 type logData = {
@@ -15,6 +16,8 @@ const Register = () => {
     password: ""
   })
 
+  const navigate = useNavigate()
+
   const handleLoginChange = (e: React.ChangeEvent<HTMLInputElement>): void => {
       setLoginData({...loginData, [e.target.name]: e.target.value})
   }
@@ -27,6 +30,9 @@ const Register = () => {
       const res = await axios.post("http://localhost:8000/api/firebase-login/", {token: token});
 
       console.log(res.data);
+      setTimeout(() => {
+        navigate("/profile")
+      }, 3000)
         }catch(err: any){
          console.log(err.message)
   }
