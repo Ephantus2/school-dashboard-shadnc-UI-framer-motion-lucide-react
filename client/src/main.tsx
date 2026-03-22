@@ -5,6 +5,7 @@ import './index.css'
 import App from './App.tsx'
 import Profile from './pages/Profile.tsx'
 import Register from './pages/register.tsx'
+import MyProfile from './pages/MyProfile.tsx'
 
 const router = createBrowserRouter(
   [
@@ -19,6 +20,10 @@ const router = createBrowserRouter(
         {
           path: 'register',
           element: <Register />
+        },
+        {
+          path: 'profile/myprofile',
+          element: <MyProfile />
         }
       ]
     }

@@ -4,8 +4,10 @@ from rest_framework import status
 from django.contrib.auth.models import User
 from firebase_admin import auth as firebase_auth
 from .models import UserProfile
+from rest_framework.permissions import AllowAny
 
 class FirebaseLoginView(APIView):
+    permission_classes=[AllowAny]
     def post(self, request):
         token = request.data.get("token")
         

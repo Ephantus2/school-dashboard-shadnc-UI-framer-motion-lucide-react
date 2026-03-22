@@ -2,6 +2,7 @@ import { useState } from "react";
 import axios from "axios"
 import {auth} from "../firebase";
 import {motion} from "framer-motion"
+import { Link } from "react-router-dom";
 
 const Profile = () => {
       const [course, setCourse] = useState("");
@@ -64,6 +65,9 @@ const Profile = () => {
         transition={{duration: 0.5}}
        >
          <h1>hello</h1>
+         <button>
+          <Link to="myprofile">Profile</Link>
+         </button>
        </motion.div>
     </div>
     </>

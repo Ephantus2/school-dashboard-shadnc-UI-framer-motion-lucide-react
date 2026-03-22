@@ -44,7 +44,8 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'rest_framework',
     'corsheaders',
-    'accounts'
+    'accounts',
+    'user_profile'
 ]
 
 MIDDLEWARE = [
@@ -138,5 +139,6 @@ FIREBASE_CREDENTIALS_PATH = os.path.join(
 REST_FRAMEWORK = {
     'DEFAULT_PERMISSION_CLASSES': [
         'accounts.permissions.FirebaseAuthenticated',
+        
     ]
 }
