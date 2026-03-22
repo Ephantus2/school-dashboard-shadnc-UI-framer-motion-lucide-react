@@ -68,6 +68,9 @@ const Profile = () => {
          <button>
           <Link to="myprofile">Profile</Link>
          </button>
+         <button>
+          <Link to="dashboard">Dashboard</Link>
+         </button>
        </motion.div>
     </div>
     </>
