@@ -44,7 +44,7 @@ const Register = () => {
   }
 
   return (
-    <div>
+    <div className="bg-red-400 flex items-center justify-center">
       <form onSubmit={handleSubmit}>
         <input type="email" placeholder="username" onChange={handleLoginChange} name="email"/>
         <input type="password" placeholder="password"  onChange={handleLoginChange} name="password"/>
