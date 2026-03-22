@@ -22,7 +22,7 @@ class FirebaseLoginView(APIView):
                 defaults={"email": email}
             )
             
-            profile = UserProfile.objects.get(user=user)
+            profile, _ = UserProfile.objects.get_or_create(user=user)
             
             
             return Response({

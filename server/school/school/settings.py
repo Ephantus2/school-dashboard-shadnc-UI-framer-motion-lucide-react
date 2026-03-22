@@ -134,3 +134,9 @@ STATIC_URL = 'static/'
 FIREBASE_CREDENTIALS_PATH = os.path.join(
     BASE_DIR, "react-django-app-78fb8-firebase-adminsdk-fbsvc-6c2c47ebfc.json"
 )
+
+REST_FRAMEWORK = {
+    'DEFAULT_PERMISSION_CLASSES': [
+        'accounts.permissions.FirebaseAuthenticated',
+    ]
+}
