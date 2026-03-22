@@ -1,7 +1,7 @@
 import { useState } from "react";
 import axios from "axios"
 import {auth} from "../firebase";
-
+import {motion} from "framer-motion"
 
 const Profile = () => {
       const [course, setCourse] = useState("");
@@ -32,6 +32,7 @@ const Profile = () => {
   }
 
   return (
+    <>
     <div>
 
       <h2>Update Profile</h2>
@@ -56,6 +57,16 @@ const Profile = () => {
       </button>
 
     </div>
+    <div>
+       <motion.div
+        initial = {{opacity: 0, x: 20}}
+        animate = {{opacity: 1, x: 0}}
+        transition={{duration: 0.5}}
+       >
+         <h1>hello</h1>
+       </motion.div>
+    </div>
+    </>
   )
 }
 

@@ -1,8 +1,9 @@
-import {auth} from "./firebase"
+import {auth} from "../firebase"
 import { signInWithEmailAndPassword } from "firebase/auth"
 import axios from "axios"
 import { useState } from "react"
-import { replace, useNavigate } from "react-router-dom"
+import { useNavigate } from "react-router-dom"
+import { Button } from "../components/ui/button"
 
 
 type logData = {
@@ -48,7 +49,7 @@ const Register = () => {
       <form onSubmit={handleSubmit}>
         <input type="email" placeholder="username" onChange={handleLoginChange} name="email"/>
         <input type="password" placeholder="password"  onChange={handleLoginChange} name="password"/>
-        <button type="submit">Login</button>
+        <Button type="submit">Login</Button>
       </form>
     </div>
   )

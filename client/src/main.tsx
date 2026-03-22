@@ -4,7 +4,7 @@ import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import './index.css'
 import App from './App.tsx'
 import Profile from './pages/Profile.tsx'
-import Register from './register.tsx'
+import Register from './pages/register.tsx'
 
 const router = createBrowserRouter(
   [
