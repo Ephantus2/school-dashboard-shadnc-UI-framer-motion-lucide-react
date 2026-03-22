@@ -40,9 +40,9 @@ const links = [
 ]
 
   return (
-    <div className='bg-blue-950 max-w-60 h-screen'>
-        <h1 className='text-red-400 text-center text-3xl mt-7'>Directo<span className='text-white'>ry.</span></h1>
-        <div className='bg-gradient-to-r from-red-400 to-red-300 flex gap-2 items-center px-4 py-1.5' >
+    <div className='bg-blue-950 max-w-60 h-full pt-3 px-2 border-box'>
+        <h1 className='text-red-400 text-center text-3xl font-bold'>Directo<span className='text-white'>ry.</span></h1>
+        <div className='bg-gradient-to-r from-red-400 to-red-300 flex gap-2 items-center px-4 py-1.5 rounded-2xl mt-3' >
             <LayoutDashboard color='white'/>
             <h1 className='text-white'>Dashboard</h1>
         </div>
@@ -67,7 +67,7 @@ const links = [
                 ))
             }
         </div>
-        <div className='p-7 mt-19'>
+        <div className='p-7 mt-12'>
             <div className='flex gap-3'>
                 <LogOutIcon color='white' />
                 <h1 className='text-white'>LogOut</h1>
