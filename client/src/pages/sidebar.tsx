@@ -54,7 +54,8 @@ const links = [
                     animate={{y: 0}}
                     transition={{delay: index * 0.1}}
                     >
-                      <div className='flex items-center justify-start gap-3 mt-5'>
+                      <div
+                      className='flex items-center justify-start gap-3 mt-5'>
 
                         <div>
                            {link.icon}

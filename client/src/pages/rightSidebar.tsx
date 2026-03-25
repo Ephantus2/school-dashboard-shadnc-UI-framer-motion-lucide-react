@@ -90,7 +90,11 @@ const getFormattedFiveDays = () => {
                     </div>
                     <div className='flex gap-3'>
                         {getFormattedFiveDays().map((day, index) => (
-                          <motion.div>
+                          <motion.div
+                          initial={{y: 10}}
+                          animate={{y: 0}}
+                          transition={{delay: index * 0.2}}
+                          >
                             <div className={day.date === new Date().getDate() ? 'bg-blue-950 rounded-md p-2 text-white' : ''}>
                                 <h1>{day.date}</h1>
                                 <h1>{day.day}</h1>
