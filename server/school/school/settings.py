@@ -133,7 +133,7 @@ USE_TZ = True
 STATIC_URL = 'static/'
 
 FIREBASE_CREDENTIALS_PATH = os.path.join(
-    BASE_DIR, "react-django-app-78fb8-firebase-adminsdk-fbsvc-6c2c47ebfc.json"
+    BASE_DIR, "react-django-app-78fb8-firebase-adminsdk-fbsvc-52544fe49a.json"
 )
 
 REST_FRAMEWORK = {
